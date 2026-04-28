@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+python-dotenv
+langchain
+langchain-core
+langgraph
+groq
+PyGithub
+jira
+beautifulsoup4
+pytest
+httpx
+
